@@ -1,1 +1,1 @@
-Welcome to the enjoy_player wiki!
+Welcome to Enjoy Player wiki.
